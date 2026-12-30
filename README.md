@@ -27,4 +27,4 @@ Java 17 · Core Java Concurrency · Spring Boot · Raw JDBC · Python · FastAPI
 
 - LinkedIn: [linkedin.com/in/kota-sandeep-kumar-a13b8a379](https://linkedin.com/in/kota-sandeep-kumar-a13b8a379)
 - Email: kotasandeepkumar2006@gmail.com
-- Portfolio: `https://<your-site>.vercel.app` (update once deployed)
+- Portfolio: [https://kota-sandeep-kumar-portfolio.vercel.app/](https://kota-sandeep-kumar-portfolio.vercel.app/)
